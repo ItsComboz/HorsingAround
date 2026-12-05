@@ -1,5 +1,13 @@
-# LCNC-Demo
+# Horsing Around
 
-Lataa Ziptiedosto ja pura se. 
+[Tutustu lähdekoodiin]
 
-Zip tiedosto sisältää Unityn projectin .exe tiedoston nimeltään "TurkuAMK LCNC project" tämä käynnistää pelin. 
+## Lataa peli
+
+Versio **1.0.0-beta.1**. Lataa käyttöjärjestelmällesi sopiva versio ja pura ladattu ZIP-paketti ennen pelin käynnistämistä.
+
+| Käyttöjärjestelmä | Arkkitehtuuri | Lataus | Käynnistys |
+| --- | --- | --- | --- |
+| Windows | x64 (Intel / AMD) | [Lataa ZIP](https://github.com/ItsComboz/TurkuAMK-LCNC-project/raw/refs/heads/main/Install/HorsingAround-v1.0.0-beta.1-windows-x64.zip) | `HorsingAround.exe` |
+| Linux | x64 (Intel / AMD) | [Lataa ZIP](https://github.com/ItsComboz/TurkuAMK-LCNC-project/raw/refs/heads/main/Install/HorsingAround-v1.0.0-beta.1-linux-x64.zip) | `./HorsingAround.x86_64` |
+| macOS | Universal: Intel x64 + Apple Silicon ARM64 | [Lataa ZIP](https://github.com/ItsComboz/TurkuAMK-LCNC-project/raw/refs/heads/main/Install/HorsingAround-v1.0.0-beta.1-macos-universal.zip) | `HorsingAround.app` |
