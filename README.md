@@ -1,6 +1,6 @@
 # Horsing Around
 
-[Tutustu lähdekoodiin]
+[Tutustu lähdekoodiin](https://github.com/ItsComboz/TurkuAMK-LCNC-project)
 
 ## Lataa peli
 
