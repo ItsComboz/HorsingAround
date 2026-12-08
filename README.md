@@ -2,6 +2,7 @@
 
 
 [Näkökulma: Tekoälyn käyttö pelinkehityksessä](https://github.com/ItsComboz/HorsingAround/blob/main/N%C3%84K%C3%96KULMA.md)
+
 [Tutustu lähdekoodiin](https://github.com/ItsComboz/TurkuAMK-LCNC-project)
 
 ## Lataa peli
