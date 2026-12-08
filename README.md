@@ -7,7 +7,7 @@
 
 ## Lataa peli
 
-Versio **1.0.0-beta.1**. Lataa käyttöjärjestelmällesi sopiva versio ja pura ladattu ZIP-paketti ennen pelin käynnistämistä.
+Versio **1.0.0-beta.2**. Lataa käyttöjärjestelmällesi sopiva versio ja pura ladattu ZIP-paketti ennen pelin käynnistämistä.
 
 | Käyttöjärjestelmä | Arkkitehtuuri | Lataus | Käynnistys |
 | --- | --- | --- | --- |
