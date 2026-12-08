@@ -106,6 +106,8 @@ Tekoäly mahdollisti projektissamme huomattavasti kunnianhimoisemman lopputuloks
 
 Parhaimmillaan se nopeutti kehitystyötä valtavasti, ratkaisi monimutkaisia teknisiä ongelmia ja automatisoi työläitä työvaiheita. Huonoimmillaan yksinkertaisen asian korjaamiseen kului kymmeniä yrityksiä, ja lopputulos saattoi olla huonompi kuin lähtötilanne.
 
+Paikallisesti pelattavan pelin kehityksessä, jossa suuri osa toiminnallisuuksista voidaan varmistaa visuaalisesti ja pelaamalla, tekoälylle voidaan antaa hyvinkin suuri rooli. Tuotantokäyttöön tarkoitetuissa järjestelmissä, joilla on ulkopuolisia käyttäjiä ja joissa korostuvat esimerkiksi tietoturva, tietosuoja ja toimintavarmuus, tekoälylle annettavaa vastuuta on kuitenkin harkittava huomattavasti tarkemmin. Toimivalta vaikuttava lopputulos ei vielä takaa, että järjestelmä on turvallinen tai luotettava.
+
 Projektimme perusteella tekoälyn tehokas hyödyntäminen ei ole pelkästään hyvien kehotteiden kirjoittamista. Se on myös kykyä tunnistaa, milloin tekoälylle kannattaa antaa vapaat kädet, milloin sen toimintaa täytyy rajata tarkasti ja milloin koko ongelmaa kannattaa lähestyä toisella tavalla.
 
 Tekoäly voi kirjoittaa koodia, generoida grafiikkaa ja rakentaa monimutkaisia järjestelmiä, mutta vastuu siitä, että lopputulos toimii ja vastaa alkuperäistä visiota, jää edelleen kehittäjälle.
